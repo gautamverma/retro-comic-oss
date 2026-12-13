@@ -1,0 +1,52 @@
+{
+  "series": "example",
+  "title": "Example series",
+  "title_narration_prefix": "",
+  "characters": {
+    "hero": {
+      "names": ["<Hindi name as printed>"],
+      "description": "Young man detective. Wide-brimmed red hat, red shirt, yellow tie",
+      "display_name": "<Hindi name>",
+      "gender": "male",
+      "age": "adult",
+      "voice_style": "confident, quick-witted",
+      "status": "core",
+      "appearances": []
+    },
+    "friend": {
+      "names": ["<Hindi name as printed>"],
+      "description": "The hero's friend. Bald, round eyes, yellow shirt",
+      "display_name": "<Hindi name>",
+      "gender": "male",
+      "age": "adult",
+      "voice_style": "nervous",
+      "status": "core",
+      "appearances": []
+    },
+    "narrator": {
+      "names": [],
+      "description": "Off-screen narrator for caption boxes",
+      "display_name": "<Hindi word for narrator>",
+      "gender": "male",
+      "age": "adult",
+      "voice_style": "calm storyteller",
+      "status": "core",
+      "appearances": []
+    }
+  },
+  "other_default": {
+    "gender": "male",
+    "age": "adult",
+    "notes": "Voice for an other_<label> character when Claude gives no gender or age"
+  },
+  "_fields": {
+    "gender": "male | female (required)",
+    "age": "child | young | adult | old (required)",
+    "names": "Hindi names and aliases as printed; used by the dialogue checks",
+    "status": "core | recurring | candidate (core and recurring voices are locked)",
+    "voice": "[Polly voice, engine, pitch factor]; written once by 'series lock-voices' and never changed after",
+    "voice_style": "notes only; not sent to Polly",
+    "display_name": "optional Hindi name used in the cast sample line",
+    "sample_line": "optional Hindi line for the cast samples"
+  }
+}

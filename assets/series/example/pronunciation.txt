@@ -1,0 +1,5 @@
+# Pronunciation fixes for every issue of this series.
+# One rule per line:   printed spelling = spelling Polly should read
+# Whole words only; longer rules win. Only the audio changes, never the script.
+# Example (remove the leading # to use it):
+# बॉंड = बॉन्ड

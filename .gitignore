@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Caches and outputs
+work/
+output/
+
+# Page scans and crops cut from them: keep third-party art out of git
+comics/*/pages/
+assets/series/*/refs/
+
+# Environment
+.env
+
+# OS
+.DS_Store

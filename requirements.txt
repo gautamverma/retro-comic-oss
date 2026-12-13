@@ -1,0 +1,6 @@
+boto3==1.44.14
+imageio-ffmpeg==0.8.2
+moviepy==1.0.3
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
